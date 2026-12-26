@@ -1,0 +1,55 @@
+# Firmware, dumps, images and proprietary binaries (never commit)
+*.img
+*.bin
+*.pac
+*.7z
+*.zip
+*.apk
+*.apkm
+*.so
+*.elf
+*.tar
+*.tar.gz
+*.lz4
+*.raw
+*.dump
+*.bmp
+
+# Local secrets / personal data
+adb_debug.prop
+adbkey
+adbkey.pub
+adb_keys
+*keys*
+backup_nv/
+prodnv/
+persist/
+pac_files/
+firmware/
+extract/
+unlock/
+work/
+verify/
+logs/
+run/
+*_old.img
+*_new.img
+*_v2.img
+chk_*.bin
+
+# Build/tool caches
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Editor/local files
+.vscode/
+.idea/
+*.swp
+*.local
+.env
