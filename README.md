@@ -1,5 +1,7 @@
 # Infinix Hot 40i (X6528B) — crDroid GSI bring-up toolkit
 
+[English version](README.en.md)
+
 Практические наработки по запуску **crDroid GSI 11.17 (Android 15, microG)** на **Infinix Hot 40i X6528B** (Unisoc UMS9230 / T606), включая:
 - восстановление через BROM (`spd_dump`) с патченными FDL1/FDL2 и проверкой readback;
 - сохранение NV/IMEI и аудит чистоты разделов/AVB;
@@ -25,16 +27,21 @@
 
 ```text
 .
-├── AGENTS.md                     # краткие правила для AI-агентов
+├── AGENTS.md                     # краткие правила для AI-агентов (RU)
+├── AGENTS.en.md                  # краткие правила для AI-агентов (EN)
+├── README.md                     # этот файл (RU)
+├── README.en.md                  # English README (EN)
 ├── docs/
-│   ├── agent-playbook.md         # подробный playbook для агентов
-│   ├── avb-partitions.md         # аудит разделов/AVB и эталонные хеши
-│   ├── display-fix.md            # причина чёрного экрана и фикс
-│   ├── logo-format.md            # формат logo-раздела и замена
-│   ├── recovery-log.md           # хронология восстановления (sanitized)
-│   └── troubleshooting.md        # симптомы и решения
+│   ├── agent-playbook.md         # подробный playbook для агентов (RU)
+│   ├── avb-partitions.md         # аудит разделов/AVB и эталонные хеши (RU)
+│   ├── display-fix.md            # причина чёрного экрана и фикс (RU)
+│   ├── logo-format.md            # формат logo-раздела и замена (RU)
+│   ├── recovery-log.md           # хронология восстановления (sanitized, RU)
+│   ├── troubleshooting.md        # симптомы и решения (RU)
+│   └── en/                       # English translations of all docs (EN)
 ├── init/
-│   ├── README.md                 # как собрать adb_debug.prop
+│   ├── README.md                 # как собрать adb_debug.prop (RU)
+│   ├── README.en.md              # how to build adb_debug.prop (EN)
 │   └── adb_debug.prop.template   # шаблон payload (без личного ключа)
 ├── scripts/
 │   ├── audit_partitions.sh       # read-only аудит на устройстве (root helper)
@@ -46,7 +53,8 @@
 │   │   ├── start_pq_watch_root.sh
 │   │   └── start_watch_host.sh   # запуск сторожа с ПК через root helper
 │   ├── patches/
-│   │   └── hwc_set_color_transform_noop.md
+│   │   ├── hwc_set_color_transform_noop.md
+│   │   └── hwc_set_color_transform_noop.en.md
 │   └── root_helper/
 │       └── push_and_run.sh       # выполнить скрипт через root-helper
 └── tools/

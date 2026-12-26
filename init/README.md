@@ -1,5 +1,7 @@
 # Init payload (`adb_debug.prop`) для `vendor_boot_a`
 
+[English version](README.en.md)
+
 `adb_debug.prop` лежит в корне ramdisk образа `vendor_boot_a` и подхватывается Android init (crDroid GSI). Он не зависит от `ro.debuggable=1`: команды запускаются от root через `u:r:phhsu_daemon:s0 root --`.
 
 ## Что делает payload

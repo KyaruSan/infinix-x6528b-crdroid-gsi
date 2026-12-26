@@ -1,6 +1,8 @@
 # AGENTS.md — правила для AI-агентов
 
-Этот репозиторий содержит инструменты и заметки по Infinix Hot 40i **X6528B** (Unisoc UMS9230) с crDroid GSI 11.17 (Android 15 microG). Подробный playbook: [`docs/agent-playbook.md`](docs/agent-playbook.md).
+English version: [AGENTS.en.md](AGENTS.en.md)
+
+Этот репозиторий содержит инструменты и заметки по Infinix Hot 40i **X6528B** (Unisoc UMS9230) с crDroid GSI 11.17 (Android 15 microG). Подробный playbook: [`docs/agent-playbook.md`](docs/agent-playbook.md) (English: [`docs/en/agent-playbook.md`](docs/en/agent-playbook.md)).
 
 ## Жёсткие запреты
 

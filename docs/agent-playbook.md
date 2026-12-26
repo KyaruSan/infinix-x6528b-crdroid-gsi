@@ -1,5 +1,7 @@
 # Playbook для AI-агентов: Infinix Hot 40i X6528B + crDroid GSI
 
+[English version](en/agent-playbook.md)
+
 Этот документ — пошаговый рабочий процесс для агента, который продолжает работу с телефоном **Infinix Hot 40i X6528B** (Unisoc UMS9230, UFS, слот `a`) после восстановления и установки **crDroid GSI 11.17 (Android 15, microG)**. Сначала прочитай `AGENTS.md` и `README.md`.
 
 ## 1. Жёсткие правила (не нарушать)

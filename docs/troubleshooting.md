@@ -1,5 +1,7 @@
 # Troubleshooting / грабли
 
+[English version](en/troubleshooting.md)
+
 ## BROM и `spd_dump`
 
 ### `1782:4d00` есть, но handshake не идёт / `LIBUSB_ERROR_TIMEOUT`

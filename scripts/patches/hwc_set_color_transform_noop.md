@@ -1,5 +1,7 @@
 # Патч `hwcomposer.unisoc.so`: `SET_COLOR_TRANSFORM` → no-op
 
+[English version](hwc_set_color_transform_noop.en.md)
+
 ## Зачем
 
 На crDroid GSI 11.17 (Android 15 microG) стоковый HWC Unisoc при включённом PQ/CM (`PQ/enable = 08 00 00 00`) гасит дисплей в чёрный экран. Один из двух компонентов фикса — сделать `SET_COLOR_TRANSFORM` безвредным no-op, чтобы HWC не активировал color transform/PQ при включении соответствующих настроек.
